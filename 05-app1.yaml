@@ -71,14 +71,14 @@ metadata:
 spec:
   parentRefs:
   - name: roboshop
-    sectionName: https
+    sectionName: https # listener
   hostnames:
-  - app1.daws92s.store
+  - app1.daws92s.store # if some one hits app1.daws92s.store on https listener
   rules:
   - matches:
     - path:
         type: PathPrefix
         value: /
     backendRefs:
-    - name: app1
+    - name: app1 # redirect traffic app1 target group configuration
       port: 80
